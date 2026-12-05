@@ -1,10 +1,10 @@
 # Prüfbericht lastenheft_kuehlanlage.pdf
 
-**Gesamt: 🔴 ROT** · 🔴 6 · 🟡 15 · 🟢 16
+**Gesamt: 🔴 ROT** · 🔴 6 · 🟡 16 · 🟢 16
 
-- Zeitpunkt (UTC): 2026-12-05T18:05:49+00:00
+- Zeitpunkt (UTC): 2026-12-05T19:55:31+00:00
 - SHA-256 der Eingabe: `8fece2f14e7e9c4cdd3c9d61c10a668e427f3b522f909a9bea0b3abad2cc9cb5`
-- Seiten: 3 · KI-Fundstellen: 21 · Modell: qwen3:14b
+- Seiten: 3 · KI-Fundstellen: 22 · Modell: qwen3:14b
 
 Ampel = Ergebnis der deterministischen Prüfung. KI-Aussagen gelten nur, wenn ihr Zitat wörtlich im Dokument steht.
 
@@ -94,15 +94,23 @@ Ampel = Ergebnis der deterministischen Prüfung. KI-Aussagen gelten nur, wenn ih
   _Wörtlich belegt, aber: auslegungsbedürftig: „soweit gesetzlich zulässig“._  
   > 5.2 Die Haftung für leichte Fahrlässigkeit ist ausgeschlossen, soweit gesetzlich zulässig
 
+- 🟡 **Anforderung** (S. 3, 7.1): Eine zugesicherte Verfügbarkeit der Kälteanlage von 99,5 % im Jahresmittel wird gefordert.  
+  _Nur sinngemäß im Dokument (Ähnlichkeit 100%), kein wörtlicher Treffer._  
+  > eine zugesicherte Verfügbarkeit der Kälteanlage von 99,5 % im Jahresmittel
+
 - 🟢 **Pflicht** (S. 1, 1.1): Der Auftragnehmer muss die Wartung, Instandhaltung und den Störungsdienst der Kälteanlage übernehmen.  
   _Wörtlich belegt, Seite und Absatz stimmen._  
   > Gegenstand dieses Lastenhefts ist die Wartung, Instandhaltung und der Störungsdienst der Kälteanlage in Halle 3 einschließlich der zugehörigen Steuerung
 
-- 🟢 **Pflicht** (S. 1, 2.1): Der Auftragnehmer muss planmäßige Wartung viermal jährlich durchführen.  
+- 🟢 **Pflicht** (S. 1, 1.2): Der Auftragnehmer muss vorherige schriftliche Zustimmung des Auftraggebers einholen, wenn Nachunternehmer eingesetzt werden.  
+  _Wörtlich belegt, Seite und Absatz stimmen._  
+  > Der Einsatz von Nachunternehmern bedarf der vorherigen schriftlichen Zustimmung des Auftraggebers
+
+- 🟢 **Anforderung** (S. 1, 2.1): Der Auftragnehmer muss viermal jährlich eine planmäßige Wartung durchführen.  
   _Wörtlich belegt, Seite und Absatz stimmen._  
   > Der Auftragnehmer führt viermal jährlich eine planmäßige Wartung gemäß Herstellervorgaben durch
 
-- 🟢 **Pflicht** (S. 1, 2.2): Der Auftragnehmer muss einen Störungsdienst 365 Tage im Jahr rund um die Uhr bereitstellen.  
+- 🟢 **Anforderung** (S. 1, 2.2): Der Auftragnehmer muss einen Störungsdienst an 365 Tagen im Jahr rund um die Uhr bereitstellen.  
   _Wörtlich belegt, Seite und Absatz stimmen._  
   > Der Auftragnehmer stellt einen Störungsdienst an 365 Tagen im Jahr rund um die Uhr bereit
 
@@ -134,23 +142,19 @@ Ampel = Ergebnis der deterministischen Prüfung. KI-Aussagen gelten nur, wenn ih
   _Wörtlich belegt, Seite und Absatz stimmen._  
   > 5.3 Die Gewährleistungsfrist für ausgeführte Arbeiten beträgt 12 Monate ab Abnahme
 
-- 🟢 **Pflicht** (S. 3, 6.1): Die Vergütung wird als jährliche Pauschale quartalsweise im Voraus gezahlt.  
+- 🟢 **Vergütung** (S. 3, 6.1): Die Vergütung wird als jährliche Pauschale quartalsweise im Voraus gezahlt.  
   _Wörtlich belegt, Seite und Absatz stimmen._  
   > Die Vergütung erfolgt als jährliche Pauschale, zahlbar quartalsweise im Voraus
 
-- 🟢 **Frist** (S. 3, 6.2): Der Vertrag verlängert sich automatisch um 12 Monate, wenn er nicht 6 Monate vorher gekündigt wird.  
+- 🟢 **Laufzeit** (S. 3, 6.2): Der Vertrag läuft 36 Monate und verlängert sich automatisch um jeweils 12 Monate, wenn er nicht mit einer Frist von 6 Monaten gekündigt wird.  
   _Wörtlich belegt, Seite und Absatz stimmen._  
   > Der Vertrag läuft 36 Monate und verlängert sich automatisch um jeweils 12 Monate, wenn er nicht mit einer Frist von 6 Monaten gekündigt wird
-
-- 🟢 **Anforderung** (S. 3, 7.1): Eine zugesicherte Verfügbarkeit der Kälteanlage von 99,5 % im Jahresmittel muss gewährleistet werden.  
-  _Wörtlich belegt, Seite und Absatz stimmen._  
-  > Abweichend von Abschnitt 2 gilt eine zugesicherte Verfügbarkeit der Kälteanlage von 99,5 % im Jahresmittel
 
 - 🟢 **Ausschluss** (S. 3, 7.2): Ausfallzeiten durch höhere Gewalt werden nicht berücksichtigt.  
   _Wörtlich belegt, Seite und Absatz stimmen._  
   > Ausfallzeiten durch höhere Gewalt bleiben unberücksichtigt
 
-- 🟢 **Pflicht** (S. 3, 8.1): Änderungen und Ergänzungen des Vertrags müssen schriftlich erfolgen.  
+- 🟢 **Anforderung** (S. 3, 8.1): Änderungen und Ergänzungen des Vertrags bedürfen der Schriftform.  
   _Wörtlich belegt, Seite und Absatz stimmen._  
   > Änderungen und Ergänzungen dieses Vertrags bedürfen der Schriftform
 

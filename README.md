@@ -42,12 +42,14 @@ Der vollständige Bericht: [`beispiel/lastenheft_kuehlanlage.pruefung.md`](beisp
 
 ## Selbsttest
 
-26 Prüfungen, davon 4 live mit dem lokalen Modell, alle bestanden:
+36 Prüfungen, davon 4 live mit dem lokalen Modell, alle bestanden:
 
 ![Selbsttest](selbsttest.png)
 
 Unter anderem werden falsche Modellantworten simuliert: Eine erfundene Klausel und eine hinzugedichtete
-Zahl werden ROT, eine falsche Seitenangabe wird GELB.
+Zahl werden ROT, eine falsche Seitenangabe wird GELB. Dazu kommen Randfälle aus der Praxis: Zeilenumbrüche
+mitten im Satz, ausgeschriebene Zahlen („drei Werktage“), Fristen mit Komma („0,5 Stunden“), ein Modell,
+das ausfällt oder die Seitenzahl weglässt, und leere Dokumente.
 
 ## Weitere Eigenschaften
 
@@ -61,6 +63,11 @@ Zahl werden ROT, eine falsche Seitenangabe wird GELB.
 - Gescannte PDFs ohne Textebene brauchen vorher eine Texterkennung (OCR).
 - Das Ergebnis ist eine Vorprüfung und ersetzt keine Rechtsberatung.
 - Was das Modell übersieht, erscheint nicht als KI-Fundstelle. Deshalb laufen die festen Regeln immer mit.
+
+## Verwandt
+
+[config-guard-showcase](https://github.com/RubynVedder/config-guard-showcase): dasselbe Prinzip für
+Änderungen an Anlagen- und Netzparametern, mit Snapshot und Rollback.
 
 ## Kontakt
 

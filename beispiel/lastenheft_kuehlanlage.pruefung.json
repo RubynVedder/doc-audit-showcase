@@ -1,20 +1,20 @@
 {
  "schema": "1.0",
  "modul": "doc_audit",
- "zeitpunkt": "2026-12-05T18:05:49+00:00",
+ "zeitpunkt": "2026-12-05T19:55:31+00:00",
  "eingabe": "lastenheft_kuehlanlage.pdf",
  "eingabe_sha256": "8fece2f14e7e9c4cdd3c9d61c10a668e427f3b522f909a9bea0b3abad2cc9cb5",
  "gesamt_ampel": "ROT",
  "anzahl": {
   "GRUEN": 16,
-  "GELB": 15,
+  "GELB": 16,
   "ROT": 6
  },
  "meta": {
   "seiten": 3,
   "absaetze": 30,
   "modell": "qwen3:14b",
-  "ki_fundstellen": 21
+  "ki_fundstellen": 22
  },
  "findings": [
   {
@@ -258,6 +258,21 @@
   },
   {
    "ampel": "GELB",
+   "kategorie": "Anforderung",
+   "aussage": "Eine zugesicherte Verfügbarkeit der Kälteanlage von 99,5 % im Jahresmittel wird gefordert.",
+   "begruendung": "Nur sinngemäß im Dokument (Ähnlichkeit 100%), kein wörtlicher Treffer.",
+   "quelle": "llm+verifiziert",
+   "seite": 3,
+   "absatz": "7.1",
+   "zitat": "eine zugesicherte Verfügbarkeit der Kälteanlage von 99,5 % im Jahresmittel",
+   "details": {
+    "llm_seite": 3,
+    "llm_absatz": "7.1",
+    "llm_zitat": "Eine zugesicherte Verfügbarkeit der Kälteanlage von 99,5 % im Jahresmittel."
+   }
+  },
+  {
+   "ampel": "GELB",
    "kategorie": "Hinweis",
    "aussage": "Automatische Verlängerung",
    "begruendung": "Regel „Automatische Verlängerung“ hat angeschlagen.",
@@ -296,7 +311,22 @@
   {
    "ampel": "GRUEN",
    "kategorie": "Pflicht",
-   "aussage": "Der Auftragnehmer muss planmäßige Wartung viermal jährlich durchführen.",
+   "aussage": "Der Auftragnehmer muss vorherige schriftliche Zustimmung des Auftraggebers einholen, wenn Nachunternehmer eingesetzt werden.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 1,
+   "absatz": "1.2",
+   "zitat": "Der Einsatz von Nachunternehmern bedarf der vorherigen schriftlichen Zustimmung des Auftraggebers",
+   "details": {
+    "llm_seite": 1,
+    "llm_absatz": "1.2",
+    "llm_zitat": "Der Einsatz von Nachunternehmern bedarf der vorherigen schriftlichen Zustimmung des Auftraggebers."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Anforderung",
+   "aussage": "Der Auftragnehmer muss viermal jährlich eine planmäßige Wartung durchführen.",
    "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
    "quelle": "llm+verifiziert",
    "seite": 1,
@@ -310,8 +340,8 @@
   },
   {
    "ampel": "GRUEN",
-   "kategorie": "Pflicht",
-   "aussage": "Der Auftragnehmer muss einen Störungsdienst 365 Tage im Jahr rund um die Uhr bereitstellen.",
+   "kategorie": "Anforderung",
+   "aussage": "Der Auftragnehmer muss einen Störungsdienst an 365 Tagen im Jahr rund um die Uhr bereitstellen.",
    "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
    "quelle": "llm+verifiziert",
    "seite": 1,
@@ -430,7 +460,7 @@
   },
   {
    "ampel": "GRUEN",
-   "kategorie": "Pflicht",
+   "kategorie": "Vergütung",
    "aussage": "Die Vergütung wird als jährliche Pauschale quartalsweise im Voraus gezahlt.",
    "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
    "quelle": "llm+verifiziert",
@@ -445,8 +475,8 @@
   },
   {
    "ampel": "GRUEN",
-   "kategorie": "Frist",
-   "aussage": "Der Vertrag verlängert sich automatisch um 12 Monate, wenn er nicht 6 Monate vorher gekündigt wird.",
+   "kategorie": "Laufzeit",
+   "aussage": "Der Vertrag läuft 36 Monate und verlängert sich automatisch um jeweils 12 Monate, wenn er nicht mit einer Frist von 6 Monaten gekündigt wird.",
    "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
    "quelle": "llm+verifiziert",
    "seite": 3,
@@ -456,21 +486,6 @@
     "llm_seite": 3,
     "llm_absatz": "6.2",
     "llm_zitat": "Der Vertrag läuft 36 Monate und verlängert sich automatisch um jeweils 12 Monate, wenn er nicht mit einer Frist von 6 Monaten gekündigt wird."
-   }
-  },
-  {
-   "ampel": "GRUEN",
-   "kategorie": "Anforderung",
-   "aussage": "Eine zugesicherte Verfügbarkeit der Kälteanlage von 99,5 % im Jahresmittel muss gewährleistet werden.",
-   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
-   "quelle": "llm+verifiziert",
-   "seite": 3,
-   "absatz": "7.1",
-   "zitat": "Abweichend von Abschnitt 2 gilt eine zugesicherte Verfügbarkeit der Kälteanlage von 99,5 % im Jahresmittel",
-   "details": {
-    "llm_seite": 3,
-    "llm_absatz": "7.1",
-    "llm_zitat": "Abweichend von Abschnitt 2 gilt eine zugesicherte Verfügbarkeit der Kälteanlage von 99,5 % im Jahresmittel."
    }
   },
   {
@@ -490,8 +505,8 @@
   },
   {
    "ampel": "GRUEN",
-   "kategorie": "Pflicht",
-   "aussage": "Änderungen und Ergänzungen des Vertrags müssen schriftlich erfolgen.",
+   "kategorie": "Anforderung",
+   "aussage": "Änderungen und Ergänzungen des Vertrags bedürfen der Schriftform.",
    "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
    "quelle": "llm+verifiziert",
    "seite": 3,
