@@ -40,16 +40,47 @@ Ergebnis mit `qwen3:14b`: **Gesamtampel ROT**. Gefunden wurden unter anderem:
 Der vollständige Bericht: [`beispiel/lastenheft_kuehlanlage.pruefung.md`](beispiel/lastenheft_kuehlanlage.pruefung.md)
 (dazu die maschinenlesbare Fassung als JSON).
 
+## Neu: NIS2-Profil für Sicherheits- und Notfallkonzepte
+
+Seit Dezember 2025 fallen in Deutschland rund 29.500 Unternehmen unter das NIS2-Umsetzungsgesetz.
+Viele haben ihre Richtlinien und Notfallpläne geschrieben, aber niemand hat geprüft, ob die
+Pflichtpunkte des BSI-Gesetzes darin wirklich geregelt sind. Mit `--profil nis2` prüft der Prüfer
+genau das, ebenfalls vollständig lokal:
+
+- **§ 30 Abs. 2 BSIG:** alle zehn Pflichtbereiche, von Risikoanalyse, Backup und Lieferkette bis
+  Kryptographie und Multi-Faktor-Authentifizierung
+- **§ 32 BSIG, Meldefristen:** Erstmeldung höchstens 24 Stunden, Meldung höchstens 72 Stunden,
+  Abschlussmeldung höchstens 1 Monat. Längere Fristen sind ROT, Tage, Wochen und Monate werden umgerechnet.
+- **§ 38 BSIG:** Geschäftsleitung setzt um und überwacht, Schulung der Geschäftsleitung
+
+Jeder Pflichtpunkt bekommt eine Fundstelle mit Seite, Absatz und wörtlichem Zitat. Ein Thema, das nur
+in einer Überschrift steht, zählt nicht als Nachweis (GELB).
+
+**Beispiel:** ein frei erfundenes IT-Notfallkonzept. Gesamtampel **ROT**, gefunden wurden:
+
+- Erstmeldung an das BSI erst nach **48 Stunden** (erlaubt sind 24)
+- Abschlussmeldung erst nach **6 Wochen** (erlaubt ist 1 Monat)
+- Backup **nie auf Wiederherstellung getestet**
+- **Keine Regelung** zu Kryptographie, Multi-Faktor-Authentifizierung, Wirksamkeitsprüfung und
+  Schulung der Geschäftsleitung
+
+Der vollständige Bericht: [`beispiel/notfallplan_nis2.pruefung.md`](beispiel/notfallplan_nis2.pruefung.md)
+
+GRUEN heißt hier „das Thema ist im Dokument geregelt“, nicht „die Maßnahme reicht aus“. Das Profil ist
+eine Vorprüfung und ersetzt weder Rechtsberatung noch ein Audit.
+
 ## Selbsttest
 
-36 Prüfungen, davon 4 live mit dem lokalen Modell, alle bestanden:
+51 Prüfungen, davon 4 live mit dem lokalen Modell, alle bestanden:
 
 ![Selbsttest](selbsttest.png)
 
 Unter anderem werden falsche Modellantworten simuliert: Eine erfundene Klausel und eine hinzugedichtete
 Zahl werden ROT, eine falsche Seitenangabe wird GELB. Dazu kommen Randfälle aus der Praxis: Zeilenumbrüche
 mitten im Satz, ausgeschriebene Zahlen („drei Werktage“), Fristen mit Komma („0,5 Stunden“), ein Modell,
-das ausfällt oder die Seitenzahl weglässt, und leere Dokumente.
+das ausfällt oder die Seitenzahl weglässt, und leere Dokumente. Für NIS2 wird zusätzlich geprüft, dass
+gesetzeskonforme Fristen keinen Fehlalarm auslösen und eine „Störungsmeldung“ an Lieferanten nicht als
+BSI-Meldung zählt.
 
 ## Weitere Eigenschaften
 

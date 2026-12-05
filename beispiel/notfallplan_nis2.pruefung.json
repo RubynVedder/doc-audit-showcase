@@ -1,0 +1,534 @@
+{
+ "schema": "1.0",
+ "modul": "doc_audit",
+ "zeitpunkt": "2026-12-05T21:20:20+00:00",
+ "eingabe": "notfallplan_nis2.pdf",
+ "eingabe_sha256": "b75051f35e50ad56d4487a3df24d5fc11099e4666ec91aae05a84f81986f016f",
+ "gesamt_ampel": "ROT",
+ "anzahl": {
+  "GRUEN": 26,
+  "GELB": 5,
+  "ROT": 7
+ },
+ "meta": {
+  "seiten": 2,
+  "absaetze": 20,
+  "regelwerk": "NIS2 (BSIG § 30, § 32, § 38)",
+  "modell": "qwen3:14b",
+  "ki_fundstellen": 14
+ },
+ "findings": [
+  {
+   "ampel": "ROT",
+   "kategorie": "Nachweis fehlt",
+   "aussage": "Wirksamkeitsprüfung der Maßnahmen (§ 30 Abs. 2 Nr. 6 BSIG)",
+   "begruendung": "Keine Regelung zu „Wirksamkeitsprüfung der Maßnahmen“ gefunden – Pflichtpunkt nach § 30 Abs. 2 Nr. 6 BSIG.",
+   "quelle": "regel",
+   "seite": null,
+   "absatz": null,
+   "zitat": null,
+   "details": {
+    "norm_ref": "§ 30 Abs. 2 Nr. 6 BSIG"
+   }
+  },
+  {
+   "ampel": "ROT",
+   "kategorie": "Nachweis fehlt",
+   "aussage": "Kryptographie (§ 30 Abs. 2 Nr. 8 BSIG)",
+   "begruendung": "Keine Regelung zu „Kryptographie“ gefunden – Pflichtpunkt nach § 30 Abs. 2 Nr. 8 BSIG.",
+   "quelle": "regel",
+   "seite": null,
+   "absatz": null,
+   "zitat": null,
+   "details": {
+    "norm_ref": "§ 30 Abs. 2 Nr. 8 BSIG"
+   }
+  },
+  {
+   "ampel": "ROT",
+   "kategorie": "Nachweis fehlt",
+   "aussage": "Multi-Faktor-Authentifizierung (§ 30 Abs. 2 Nr. 10 BSIG)",
+   "begruendung": "Keine Regelung zu „Multi-Faktor-Authentifizierung“ gefunden – Pflichtpunkt nach § 30 Abs. 2 Nr. 10 BSIG.",
+   "quelle": "regel",
+   "seite": null,
+   "absatz": null,
+   "zitat": null,
+   "details": {
+    "norm_ref": "§ 30 Abs. 2 Nr. 10 BSIG"
+   }
+  },
+  {
+   "ampel": "ROT",
+   "kategorie": "Nachweis fehlt",
+   "aussage": "Schulung der Geschäftsleitung (§ 38 Abs. 3 BSIG)",
+   "begruendung": "Keine Regelung zu „Schulung der Geschäftsleitung“ gefunden – Pflichtpunkt nach § 38 Abs. 3 BSIG.",
+   "quelle": "regel",
+   "seite": null,
+   "absatz": null,
+   "zitat": null,
+   "details": {
+    "norm_ref": "§ 38 Abs. 3 BSIG"
+   }
+  },
+  {
+   "ampel": "ROT",
+   "kategorie": "Frist zu lang",
+   "aussage": "Frühe Erstmeldung: 48 Stunden",
+   "begruendung": "§ 32 Abs. 1 Nr. 1 BSIG verlangt höchstens 24 Stunden – im Dokument stehen 48 Stunden.",
+   "quelle": "regel",
+   "seite": 1,
+   "absatz": "2.2",
+   "zitat": "2.2 Die Erstmeldung an das BSI erfolgt spätestens 48 Stunden nach Kenntnis des Vorfalls",
+   "details": {}
+  },
+  {
+   "ampel": "ROT",
+   "kategorie": "Frist zu lang",
+   "aussage": "Abschlussmeldung: 6 Wochen",
+   "begruendung": "§ 32 Abs. 1 Nr. 4 BSIG verlangt höchstens 744 Stunden – im Dokument stehen 6 Wochen.",
+   "quelle": "regel",
+   "seite": 1,
+   "absatz": "2.4",
+   "zitat": "2.4 Die Abschlussmeldung wird innerhalb von 6 Wochen nach der Meldung übermittelt",
+   "details": {}
+  },
+  {
+   "ampel": "ROT",
+   "kategorie": "Hinweis",
+   "aussage": "Backup ohne Wiederherstellungstest",
+   "begruendung": "Regel „Backup ohne Wiederherstellungstest“ hat angeschlagen.",
+   "quelle": "regel",
+   "seite": 2,
+   "absatz": "3.1",
+   "zitat": "3.1 Ein tägliches Backup aller Server wird auf ein getrenntes System geschrieben. Das Backup wurde bisher nicht getestet",
+   "details": {}
+  },
+  {
+   "ampel": "GELB",
+   "kategorie": "Nachweis fehlt",
+   "aussage": "Gesicherte Notfallkommunikation (§ 30 Abs. 2 Nr. 10 BSIG)",
+   "begruendung": "Keine Regelung zu „Gesicherte Notfallkommunikation“ gefunden – Pflichtpunkt nach § 30 Abs. 2 Nr. 10 BSIG.",
+   "quelle": "regel",
+   "seite": null,
+   "absatz": null,
+   "zitat": null,
+   "details": {
+    "norm_ref": "§ 30 Abs. 2 Nr. 10 BSIG"
+   }
+  },
+  {
+   "ampel": "GELB",
+   "kategorie": "Anforderung",
+   "aussage": "Die Wiederherstellung kritischer Systeme ist in angemessener Zeit sicherzustellen.",
+   "begruendung": "Wörtlich belegt, aber: auslegungsbedürftig: „angemessen“.",
+   "quelle": "llm+verifiziert",
+   "seite": 2,
+   "absatz": "3.2",
+   "zitat": "Die Wiederherstellung kritischer Systeme ist in angemessener Zeit sicherzustellen",
+   "details": {
+    "llm_seite": 2,
+    "llm_absatz": "3.2",
+    "llm_zitat": "Die Wiederherstellung kritischer Systeme ist in angemessener Zeit sicherzustellen."
+   }
+  },
+  {
+   "ampel": "GELB",
+   "kategorie": "Anforderung",
+   "aussage": "Sicherheitsupdates werden zeitnah eingespielt; bekannte Schwachstellen werden monatlich bewertet.",
+   "begruendung": "Wörtlich belegt, aber: auslegungsbedürftig: „zeitnah“.",
+   "quelle": "llm+verifiziert",
+   "seite": 2,
+   "absatz": "4.2",
+   "zitat": "Sicherheitsupdates werden zeitnah eingespielt; bekannte Schwachstellen werden monatlich bewertet",
+   "details": {
+    "llm_seite": 2,
+    "llm_absatz": "4.2",
+    "llm_zitat": "Sicherheitsupdates werden zeitnah eingespielt; bekannte Schwachstellen werden monatlich bewertet."
+   }
+  },
+  {
+   "ampel": "GELB",
+   "kategorie": "Auslegung",
+   "aussage": "Unbestimmte Formulierung: „angemessen“",
+   "begruendung": "Begriff ist nicht messbar und muss konkretisiert werden.",
+   "quelle": "regel",
+   "seite": 2,
+   "absatz": "3.2",
+   "zitat": "3.2 Die Wiederherstellung kritischer Systeme ist in angemessener Zeit sicherzustellen",
+   "details": {}
+  },
+  {
+   "ampel": "GELB",
+   "kategorie": "Auslegung",
+   "aussage": "Unbestimmte Formulierung: „zeitnah“",
+   "begruendung": "Begriff ist nicht messbar und muss konkretisiert werden.",
+   "quelle": "regel",
+   "seite": 2,
+   "absatz": "4.2",
+   "zitat": "4.2 Sicherheitsupdates werden zeitnah eingespielt; bekannte Schwachstellen werden monatlich bewertet",
+   "details": {}
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Pflicht",
+   "aussage": "Das Konzept gilt für alle IT-Systeme der Muster Antriebstechnik GmbH an den Standorten Nord und Süd.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 1,
+   "absatz": "1.1",
+   "zitat": "1.1 Dieses Konzept gilt für alle IT-Systeme der Muster Antriebstechnik GmbH an den Standorten Nord und Süd",
+   "details": {
+    "llm_seite": 1,
+    "llm_absatz": "1.1",
+    "llm_zitat": "1.1 Dieses Konzept gilt für alle IT-Systeme der Muster Antriebstechnik GmbH an den Standorten Nord und Süd."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Pflicht",
+   "aussage": "Die Geschäftsführung ist für die Umsetzung verantwortlich und überwacht die Maßnahmen halbjährlich.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 1,
+   "absatz": "1.2",
+   "zitat": "1.2 Die Geschäftsführung ist für die Umsetzung verantwortlich und überwacht die Maßnahmen halbjährlich",
+   "details": {
+    "llm_seite": 1,
+    "llm_absatz": "1.2",
+    "llm_zitat": "1.2 Die Geschäftsführung ist für die Umsetzung verantwortlich und überwacht die Maßnahmen halbjährlich."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Pflicht",
+   "aussage": "Grundlage ist eine jährliche Risikoanalyse aller geschäftskritischen Systeme.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 1,
+   "absatz": "1.3",
+   "zitat": "1.3 Grundlage ist eine jährliche Risikoanalyse aller geschäftskritischen Systeme",
+   "details": {
+    "llm_seite": 1,
+    "llm_absatz": "1.3",
+    "llm_zitat": "1.3 Grundlage ist eine jährliche Risikoanalyse aller geschäftskritischen Systeme."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Frist",
+   "aussage": "Die Erstmeldung an das BSI erfolgt spätestens 48 Stunden nach Kenntnis des Vorfalls.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 1,
+   "absatz": "2.2",
+   "zitat": "2.2 Die Erstmeldung an das BSI erfolgt spätestens 48 Stunden nach Kenntnis des Vorfalls",
+   "details": {
+    "llm_seite": 1,
+    "llm_absatz": "2.2",
+    "llm_zitat": "2.2 Die Erstmeldung an das BSI erfolgt spätestens 48 Stunden nach Kenntnis des Vorfalls."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Frist",
+   "aussage": "Eine Meldung mit erster Bewertung des Schweregrads folgt spätestens 72 Stunden nach Kenntnis.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 1,
+   "absatz": "2.3",
+   "zitat": "2.3 Eine Meldung mit erster Bewertung des Schweregrads folgt spätestens 72 Stunden nach Kenntnis",
+   "details": {
+    "llm_seite": 1,
+    "llm_absatz": "2.3",
+    "llm_zitat": "2.3 Eine Meldung mit erster Bewertung des Schweregrads folgt spätestens 72 Stunden nach Kenntnis."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Frist",
+   "aussage": "Die Abschlussmeldung wird innerhalb von 6 Wochen nach der Meldung übermittelt.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 1,
+   "absatz": "2.4",
+   "zitat": "2.4 Die Abschlussmeldung wird innerhalb von 6 Wochen nach der Meldung übermittelt",
+   "details": {
+    "llm_seite": 1,
+    "llm_absatz": "2.4",
+    "llm_zitat": "2.4 Die Abschlussmeldung wird innerhalb von 6 Wochen nach der Meldung übermittelt."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Nachweis",
+   "aussage": "Risikoanalyse und IT-Sicherheitskonzept (§ 30 Abs. 2 Nr. 1 BSIG)",
+   "begruendung": "Thema im Dokument behandelt (Fundstelle). Ob die Maßnahme ausreicht, ist damit nicht bewertet.",
+   "quelle": "regel",
+   "seite": 1,
+   "absatz": "Abs. 1",
+   "zitat": "IT-NOTFALL- UND SICHERHEITSKONZEPT Muster Antriebstechnik GmbH (fiktiv) · Version 0.9 · Alle Angaben frei erfunden (Testdokument)",
+   "details": {
+    "norm_ref": "§ 30 Abs. 2 Nr. 1 BSIG"
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Nachweis",
+   "aussage": "Bewältigung von Sicherheitsvorfällen (§ 30 Abs. 2 Nr. 2 BSIG)",
+   "begruendung": "Thema im Dokument behandelt (Fundstelle). Ob die Maßnahme ausreicht, ist damit nicht bewertet.",
+   "quelle": "regel",
+   "seite": 1,
+   "absatz": "2.1",
+   "zitat": "2.1 Sicherheitsvorfälle werden nach einem festen Ablauf durch das IT-Team behandelt und dokumentiert",
+   "details": {
+    "norm_ref": "§ 30 Abs. 2 Nr. 2 BSIG"
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Nachweis",
+   "aussage": "Frühe Erstmeldung an das BSI (24 Stunden) (§ 32 Abs. 1 Nr. 1 BSIG)",
+   "begruendung": "Thema im Dokument behandelt (Fundstelle). Ob die Maßnahme ausreicht, ist damit nicht bewertet.",
+   "quelle": "regel",
+   "seite": 1,
+   "absatz": "2.2",
+   "zitat": "2.2 Die Erstmeldung an das BSI erfolgt spätestens 48 Stunden nach Kenntnis des Vorfalls",
+   "details": {
+    "norm_ref": "§ 32 Abs. 1 Nr. 1 BSIG"
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Nachweis",
+   "aussage": "Meldung mit erster Bewertung (72 Stunden) (§ 32 Abs. 1 Nr. 2 BSIG)",
+   "begruendung": "Thema im Dokument behandelt (Fundstelle). Ob die Maßnahme ausreicht, ist damit nicht bewertet.",
+   "quelle": "regel",
+   "seite": 1,
+   "absatz": "2.3",
+   "zitat": "2.3 Eine Meldung mit erster Bewertung des Schweregrads folgt spätestens 72 Stunden nach Kenntnis",
+   "details": {
+    "norm_ref": "§ 32 Abs. 1 Nr. 2 BSIG"
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Nachweis",
+   "aussage": "Abschlussmeldung (1 Monat) (§ 32 Abs. 1 Nr. 4 BSIG)",
+   "begruendung": "Thema im Dokument behandelt (Fundstelle). Ob die Maßnahme ausreicht, ist damit nicht bewertet.",
+   "quelle": "regel",
+   "seite": 1,
+   "absatz": "2.4",
+   "zitat": "2.4 Die Abschlussmeldung wird innerhalb von 6 Wochen nach der Meldung übermittelt",
+   "details": {
+    "norm_ref": "§ 32 Abs. 1 Nr. 4 BSIG"
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Nachweis",
+   "aussage": "Meldestelle BSI benannt (§ 32 Abs. 1 BSIG)",
+   "begruendung": "Thema im Dokument behandelt (Fundstelle). Ob die Maßnahme ausreicht, ist damit nicht bewertet.",
+   "quelle": "regel",
+   "seite": 1,
+   "absatz": "2.2",
+   "zitat": "2.2 Die Erstmeldung an das BSI erfolgt spätestens 48 Stunden nach Kenntnis des Vorfalls",
+   "details": {
+    "norm_ref": "§ 32 Abs. 1 BSIG"
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Nachweis",
+   "aussage": "Geschäftsleitung setzt um und überwacht (§ 38 Abs. 1 BSIG)",
+   "begruendung": "Thema im Dokument behandelt (Fundstelle). Ob die Maßnahme ausreicht, ist damit nicht bewertet.",
+   "quelle": "regel",
+   "seite": 1,
+   "absatz": "1.2",
+   "zitat": "1.2 Die Geschäftsführung ist für die Umsetzung verantwortlich und überwacht die Maßnahmen halbjährlich",
+   "details": {
+    "norm_ref": "§ 38 Abs. 1 BSIG"
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Anforderung",
+   "aussage": "Ein tägliches Backup aller Server wird auf ein getrenntes System geschrieben.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 2,
+   "absatz": "3.1",
+   "zitat": "Ein tägliches Backup aller Server wird auf ein getrenntes System geschrieben",
+   "details": {
+    "llm_seite": 2,
+    "llm_absatz": "3.1",
+    "llm_zitat": "Ein tägliches Backup aller Server wird auf ein getrenntes System geschrieben."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Anforderung",
+   "aussage": "Das Backup wurde bisher nicht getestet.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 2,
+   "absatz": "3.1",
+   "zitat": "Das Backup wurde bisher nicht getestet",
+   "details": {
+    "llm_seite": 2,
+    "llm_absatz": "3.1",
+    "llm_zitat": "Das Backup wurde bisher nicht getestet."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Anforderung",
+   "aussage": "Im Krisenfall tritt der Krisenstab aus Geschäftsführung, IT-Leitung und Produktion zusammen.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 2,
+   "absatz": "3.3",
+   "zitat": "Im Krisenfall tritt der Krisenstab aus Geschäftsführung, IT-Leitung und Produktion zusammen",
+   "details": {
+    "llm_seite": 2,
+    "llm_absatz": "3.3",
+    "llm_zitat": "Im Krisenfall tritt der Krisenstab aus Geschäftsführung, IT-Leitung und Produktion zusammen."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Anforderung",
+   "aussage": "Lieferanten mit Zugriff auf unsere Systeme müssen Sicherheitsanforderungen vertraglich bestätigen.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 2,
+   "absatz": "4.1",
+   "zitat": "Lieferanten mit Zugriff auf unsere Systeme müssen Sicherheitsanforderungen vertraglich bestätigen",
+   "details": {
+    "llm_seite": 2,
+    "llm_absatz": "4.1",
+    "llm_zitat": "Lieferanten mit Zugriff auf unsere Systeme müssen Sicherheitsanforderungen vertraglich bestätigen."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Anforderung",
+   "aussage": "Zugriffsrechte werden nach dem Prinzip der minimalen Rechte vergeben und jährlich überprüft.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 2,
+   "absatz": "4.3",
+   "zitat": "Zugriffsrechte werden nach dem Prinzip der minimalen Rechte vergeben und jährlich überprüft",
+   "details": {
+    "llm_seite": 2,
+    "llm_absatz": "4.3",
+    "llm_zitat": "Zugriffsrechte werden nach dem Prinzip der minimalen Rechte vergeben und jährlich überprüft."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Anforderung",
+   "aussage": "Alle Mitarbeitenden erhalten jährlich eine Schulung zur Informationssicherheit.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 2,
+   "absatz": "5.1",
+   "zitat": "Alle Mitarbeitenden erhalten jährlich eine Schulung zur Informationssicherheit",
+   "details": {
+    "llm_seite": 2,
+    "llm_absatz": "5.1",
+    "llm_zitat": "Alle Mitarbeitenden erhalten jährlich eine Schulung zur Informationssicherheit."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Nachweis",
+   "aussage": "Backup-Management (§ 30 Abs. 2 Nr. 3 BSIG)",
+   "begruendung": "Thema im Dokument behandelt (Fundstelle). Ob die Maßnahme ausreicht, ist damit nicht bewertet.",
+   "quelle": "regel",
+   "seite": 2,
+   "absatz": "3.1",
+   "zitat": "3.1 Ein tägliches Backup aller Server wird auf ein getrenntes System geschrieben. Das Backup wurde bisher nicht getestet",
+   "details": {
+    "norm_ref": "§ 30 Abs. 2 Nr. 3 BSIG"
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Nachweis",
+   "aussage": "Wiederherstellung nach Notfall (§ 30 Abs. 2 Nr. 3 BSIG)",
+   "begruendung": "Thema im Dokument behandelt (Fundstelle). Ob die Maßnahme ausreicht, ist damit nicht bewertet.",
+   "quelle": "regel",
+   "seite": 2,
+   "absatz": "3.2",
+   "zitat": "3.2 Die Wiederherstellung kritischer Systeme ist in angemessener Zeit sicherzustellen",
+   "details": {
+    "norm_ref": "§ 30 Abs. 2 Nr. 3 BSIG"
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Nachweis",
+   "aussage": "Krisenmanagement (§ 30 Abs. 2 Nr. 3 BSIG)",
+   "begruendung": "Thema im Dokument behandelt (Fundstelle). Ob die Maßnahme ausreicht, ist damit nicht bewertet.",
+   "quelle": "regel",
+   "seite": 2,
+   "absatz": "3.3",
+   "zitat": "3.3 Im Krisenfall tritt der Krisenstab aus Geschäftsführung, IT-Leitung und Produktion zusammen",
+   "details": {
+    "norm_ref": "§ 30 Abs. 2 Nr. 3 BSIG"
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Nachweis",
+   "aussage": "Sicherheit der Lieferkette (§ 30 Abs. 2 Nr. 4 BSIG)",
+   "begruendung": "Thema im Dokument behandelt (Fundstelle). Ob die Maßnahme ausreicht, ist damit nicht bewertet.",
+   "quelle": "regel",
+   "seite": 2,
+   "absatz": "4.1",
+   "zitat": "4.1 Lieferanten mit Zugriff auf unsere Systeme müssen Sicherheitsanforderungen vertraglich bestätigen",
+   "details": {
+    "norm_ref": "§ 30 Abs. 2 Nr. 4 BSIG"
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Nachweis",
+   "aussage": "Schwachstellenmanagement / sichere Entwicklung und Wartung (§ 30 Abs. 2 Nr. 5 BSIG)",
+   "begruendung": "Thema im Dokument behandelt (Fundstelle). Ob die Maßnahme ausreicht, ist damit nicht bewertet.",
+   "quelle": "regel",
+   "seite": 2,
+   "absatz": "4.2",
+   "zitat": "4.2 Sicherheitsupdates werden zeitnah eingespielt; bekannte Schwachstellen werden monatlich bewertet",
+   "details": {
+    "norm_ref": "§ 30 Abs. 2 Nr. 5 BSIG"
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Nachweis",
+   "aussage": "Schulung und Sensibilisierung (§ 30 Abs. 2 Nr. 7 BSIG)",
+   "begruendung": "Thema im Dokument behandelt (Fundstelle). Ob die Maßnahme ausreicht, ist damit nicht bewertet.",
+   "quelle": "regel",
+   "seite": 2,
+   "absatz": "5.1",
+   "zitat": "5.1 Alle Mitarbeitenden erhalten jährlich eine Schulung zur Informationssicherheit",
+   "details": {
+    "norm_ref": "§ 30 Abs. 2 Nr. 7 BSIG"
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Nachweis",
+   "aussage": "Personalsicherheit und Zugriffskontrolle (§ 30 Abs. 2 Nr. 9 BSIG)",
+   "begruendung": "Thema im Dokument behandelt (Fundstelle). Ob die Maßnahme ausreicht, ist damit nicht bewertet.",
+   "quelle": "regel",
+   "seite": 2,
+   "absatz": "4.3",
+   "zitat": "4.3 Zugriffsrechte werden nach dem Prinzip der minimalen Rechte vergeben und jährlich überprüft",
+   "details": {
+    "norm_ref": "§ 30 Abs. 2 Nr. 9 BSIG"
+   }
+  }
+ ]
+}
