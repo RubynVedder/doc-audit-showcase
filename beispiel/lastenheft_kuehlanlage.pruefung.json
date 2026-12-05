@@ -1,0 +1,522 @@
+{
+ "schema": "1.0",
+ "modul": "doc_audit",
+ "zeitpunkt": "2026-12-05T18:05:49+00:00",
+ "eingabe": "lastenheft_kuehlanlage.pdf",
+ "eingabe_sha256": "8fece2f14e7e9c4cdd3c9d61c10a668e427f3b522f909a9bea0b3abad2cc9cb5",
+ "gesamt_ampel": "ROT",
+ "anzahl": {
+  "GRUEN": 16,
+  "GELB": 15,
+  "ROT": 6
+ },
+ "meta": {
+  "seiten": 3,
+  "absaetze": 30,
+  "modell": "qwen3:14b",
+  "ki_fundstellen": 21
+ },
+ "findings": [
+  {
+   "ampel": "ROT",
+   "kategorie": "Pflichtangabe",
+   "aussage": "Gerichtsstand fehlt",
+   "begruendung": "Keine Regelung zu „Gerichtsstand“ im Dokument gefunden.",
+   "quelle": "regel",
+   "seite": null,
+   "absatz": null,
+   "zitat": null,
+   "details": {}
+  },
+  {
+   "ampel": "ROT",
+   "kategorie": "Pflichtangabe",
+   "aussage": "Haftungsobergrenze fehlt",
+   "begruendung": "Keine Regelung zu „Haftungsobergrenze“ im Dokument gefunden.",
+   "quelle": "regel",
+   "seite": null,
+   "absatz": null,
+   "zitat": null,
+   "details": {}
+  },
+  {
+   "ampel": "ROT",
+   "kategorie": "Widerspruch",
+   "aussage": "Verfügbarkeit: 99,9 – an anderer Stelle anders",
+   "begruendung": "Widersprüchliche Angaben zu Verfügbarkeit: 99,9 (Seite 1, 2.3); 99,5 (Seite 3, 7.1).",
+   "quelle": "regel",
+   "seite": 1,
+   "absatz": "2.3",
+   "zitat": "2.3 Die Verfügbarkeit der Kälteanlage muss im Jahresmittel mindestens 99,9 % betragen",
+   "details": {
+    "werte": [
+     "99,5",
+     "99,9"
+    ]
+   }
+  },
+  {
+   "ampel": "ROT",
+   "kategorie": "Vertragsstrafe",
+   "aussage": "2 % pro Stunde",
+   "begruendung": "Satz von 2 % pro Stunde über der Grenze von 0,1 %.",
+   "quelle": "regel",
+   "seite": 2,
+   "absatz": "4.1",
+   "zitat": "4.1 Bei Überschreitung der Reaktionszeit nach 3.1 wird eine Vertragsstrafe von 2 % der jährlichen Auftragssumme pro angefangener Stunde fällig",
+   "details": {}
+  },
+  {
+   "ampel": "ROT",
+   "kategorie": "Vertragsstrafe",
+   "aussage": "Vertragsstrafe ohne Obergrenze",
+   "begruendung": "Die Vertragsstrafe ist nicht begrenzt – unkalkulierbares Risiko.",
+   "quelle": "regel",
+   "seite": 2,
+   "absatz": "4.2",
+   "zitat": "4.2 Die Vertragsstrafe ist der Höhe nach nicht begrenzt",
+   "details": {}
+  },
+  {
+   "ampel": "ROT",
+   "kategorie": "Widerspruch",
+   "aussage": "Verfügbarkeit: 99,5 – an anderer Stelle anders",
+   "begruendung": "Widersprüchliche Angaben zu Verfügbarkeit: 99,9 (Seite 1, 2.3); 99,5 (Seite 3, 7.1).",
+   "quelle": "regel",
+   "seite": 3,
+   "absatz": "7.1",
+   "zitat": "7.1 Abweichend von Abschnitt 2 gilt eine zugesicherte Verfügbarkeit der Kälteanlage von 99,5 % im Jahresmittel",
+   "details": {
+    "werte": [
+     "99,5",
+     "99,9"
+    ]
+   }
+  },
+  {
+   "ampel": "GELB",
+   "kategorie": "Pflicht",
+   "aussage": "Der Auftragnehmer muss eigenes, qualifiziertes Personal einsetzen.",
+   "begruendung": "Wörtlich belegt, aber: auslegungsbedürftig: „sämtliche“.",
+   "quelle": "llm+verifiziert",
+   "seite": 1,
+   "absatz": "1.2",
+   "zitat": "Der Auftragnehmer übernimmt sämtliche Arbeiten mit eigenem, qualifiziertem Personal",
+   "details": {
+    "llm_seite": 1,
+    "llm_absatz": "1.2",
+    "llm_zitat": "Der Auftragnehmer übernimmt sämtliche Arbeiten mit eigenem, qualifiziertem Personal."
+   }
+  },
+  {
+   "ampel": "GELB",
+   "kategorie": "Anforderung",
+   "aussage": "Der Auftragnehmer muss Ersatzteile in angemessener Menge vorhalten.",
+   "begruendung": "Wörtlich belegt, aber: auslegungsbedürftig: „angemessen“.",
+   "quelle": "llm+verifiziert",
+   "seite": 1,
+   "absatz": "2.4",
+   "zitat": "Ersatzteile sind in angemessener Menge vorzuhalten",
+   "details": {
+    "llm_seite": 1,
+    "llm_absatz": "2.4",
+    "llm_zitat": "Ersatzteile sind in angemessener Menge vorzuhalten."
+   }
+  },
+  {
+   "ampel": "GELB",
+   "kategorie": "Auslegung",
+   "aussage": "Unbestimmte Formulierung: „sämtliche“",
+   "begruendung": "Begriff ist nicht messbar und muss konkretisiert werden.",
+   "quelle": "regel",
+   "seite": 1,
+   "absatz": "1.2",
+   "zitat": "1.2 Der Auftragnehmer übernimmt sämtliche Arbeiten mit eigenem, qualifiziertem Personal. Der Einsatz von Nachunternehmern bedarf der vorherigen schriftlichen Zustimmung des Auftraggebers",
+   "details": {}
+  },
+  {
+   "ampel": "GELB",
+   "kategorie": "Auslegung",
+   "aussage": "Unbestimmte Formulierung: „angemessen“",
+   "begruendung": "Begriff ist nicht messbar und muss konkretisiert werden.",
+   "quelle": "regel",
+   "seite": 1,
+   "absatz": "2.4",
+   "zitat": "2.4 Ersatzteile sind in angemessener Menge vorzuhalten",
+   "details": {}
+  },
+  {
+   "ampel": "GELB",
+   "kategorie": "Hinweis",
+   "aussage": "Nachunternehmer nur mit Zustimmung",
+   "begruendung": "Regel „Nachunternehmer nur mit Zustimmung“ hat angeschlagen.",
+   "quelle": "regel",
+   "seite": 1,
+   "absatz": "1.2",
+   "zitat": "1.2 Der Auftragnehmer übernimmt sämtliche Arbeiten mit eigenem, qualifiziertem Personal. Der Einsatz von Nachunternehmern bedarf der vorherigen schriftlichen Zustimmung des Auftraggebers",
+   "details": {}
+  },
+  {
+   "ampel": "GELB",
+   "kategorie": "Frist",
+   "aussage": "Mängel sind unverzüglich anzuzeigen.",
+   "begruendung": "Wörtlich belegt, aber: auslegungsbedürftig: „unverzüglich“.",
+   "quelle": "llm+verifiziert",
+   "seite": 2,
+   "absatz": "3.4",
+   "zitat": "3.4 Mängel sind unverzüglich anzuzeigen",
+   "details": {
+    "llm_seite": 2,
+    "llm_absatz": "3.4",
+    "llm_zitat": "3.4 Mängel sind unverzüglich anzuzeigen."
+   }
+  },
+  {
+   "ampel": "GELB",
+   "kategorie": "Haftung",
+   "aussage": "Der Auftragnehmer haftet für Schäden in angemessenem Umfang.",
+   "begruendung": "Wörtlich belegt, aber: auslegungsbedürftig: „angemessen“.",
+   "quelle": "llm+verifiziert",
+   "seite": 2,
+   "absatz": "5.1",
+   "zitat": "5.1 Der Auftragnehmer haftet für Schäden in angemessenem Umfang",
+   "details": {
+    "llm_seite": 2,
+    "llm_absatz": "5.1",
+    "llm_zitat": "5.1 Der Auftragnehmer haftet für Schäden in angemessenem Umfang."
+   }
+  },
+  {
+   "ampel": "GELB",
+   "kategorie": "Haftung",
+   "aussage": "Die Haftung für leichte Fahrlässigkeit ist ausgeschlossen, soweit gesetzlich zulässig.",
+   "begruendung": "Wörtlich belegt, aber: auslegungsbedürftig: „soweit gesetzlich zulässig“.",
+   "quelle": "llm+verifiziert",
+   "seite": 2,
+   "absatz": "5.2",
+   "zitat": "5.2 Die Haftung für leichte Fahrlässigkeit ist ausgeschlossen, soweit gesetzlich zulässig",
+   "details": {
+    "llm_seite": 2,
+    "llm_absatz": "5.2",
+    "llm_zitat": "5.2 Die Haftung für leichte Fahrlässigkeit ist ausgeschlossen, soweit gesetzlich zulässig."
+   }
+  },
+  {
+   "ampel": "GELB",
+   "kategorie": "Frist",
+   "aussage": "2 Stunden: sehr kurze Frist in Stunden",
+   "begruendung": "Frist von 2 Stunden liegt im Warnbereich (≤ 4).",
+   "quelle": "regel",
+   "seite": 2,
+   "absatz": "3.1",
+   "zitat": "3.1 Die Reaktionszeit bei Störungen beträgt 2 Stunden ab Eingang der Meldung",
+   "details": {}
+  },
+  {
+   "ampel": "GELB",
+   "kategorie": "Frist",
+   "aussage": "3 Werktage: kurze Frist in Werktagen",
+   "begruendung": "Frist von 3 Werktage liegt im Warnbereich (≤ 3).",
+   "quelle": "regel",
+   "seite": 2,
+   "absatz": "3.3",
+   "zitat": "3.3 Der Wartungsbericht ist spätestens 3 Werktage nach jeder Wartung vorzulegen",
+   "details": {}
+  },
+  {
+   "ampel": "GELB",
+   "kategorie": "Auslegung",
+   "aussage": "Unbestimmte Formulierung: „unverzüglich“",
+   "begruendung": "Begriff ist nicht messbar und muss konkretisiert werden.",
+   "quelle": "regel",
+   "seite": 2,
+   "absatz": "3.4",
+   "zitat": "3.4 Mängel sind unverzüglich anzuzeigen",
+   "details": {}
+  },
+  {
+   "ampel": "GELB",
+   "kategorie": "Auslegung",
+   "aussage": "Unbestimmte Formulierung: „angemessen“",
+   "begruendung": "Begriff ist nicht messbar und muss konkretisiert werden.",
+   "quelle": "regel",
+   "seite": 2,
+   "absatz": "5.1",
+   "zitat": "5.1 Der Auftragnehmer haftet für Schäden in angemessenem Umfang",
+   "details": {}
+  },
+  {
+   "ampel": "GELB",
+   "kategorie": "Auslegung",
+   "aussage": "Unbestimmte Formulierung: „soweit gesetzlich zulässig“",
+   "begruendung": "Begriff ist nicht messbar und muss konkretisiert werden.",
+   "quelle": "regel",
+   "seite": 2,
+   "absatz": "5.2",
+   "zitat": "5.2 Die Haftung für leichte Fahrlässigkeit ist ausgeschlossen, soweit gesetzlich zulässig",
+   "details": {}
+  },
+  {
+   "ampel": "GELB",
+   "kategorie": "Hinweis",
+   "aussage": "Automatische Verlängerung",
+   "begruendung": "Regel „Automatische Verlängerung“ hat angeschlagen.",
+   "quelle": "regel",
+   "seite": 3,
+   "absatz": "6.2",
+   "zitat": "6.2 Der Vertrag läuft 36 Monate und verlängert sich automatisch um jeweils 12 Monate, wenn er nicht mit einer Frist von 6 Monaten gekündigt wird",
+   "details": {}
+  },
+  {
+   "ampel": "GELB",
+   "kategorie": "Hinweis",
+   "aussage": "Vorauszahlung",
+   "begruendung": "Regel „Vorauszahlung“ hat angeschlagen.",
+   "quelle": "regel",
+   "seite": 3,
+   "absatz": "6.1",
+   "zitat": "6.1 Die Vergütung erfolgt als jährliche Pauschale, zahlbar quartalsweise im Voraus",
+   "details": {}
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Pflicht",
+   "aussage": "Der Auftragnehmer muss die Wartung, Instandhaltung und den Störungsdienst der Kälteanlage übernehmen.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 1,
+   "absatz": "1.1",
+   "zitat": "Gegenstand dieses Lastenhefts ist die Wartung, Instandhaltung und der Störungsdienst der Kälteanlage in Halle 3 einschließlich der zugehörigen Steuerung",
+   "details": {
+    "llm_seite": 1,
+    "llm_absatz": "1.1",
+    "llm_zitat": "Gegenstand dieses Lastenhefts ist die Wartung, Instandhaltung und der Störungsdienst der Kälteanlage in Halle 3 einschließlich der zugehörigen Steuerung."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Pflicht",
+   "aussage": "Der Auftragnehmer muss planmäßige Wartung viermal jährlich durchführen.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 1,
+   "absatz": "2.1",
+   "zitat": "Der Auftragnehmer führt viermal jährlich eine planmäßige Wartung gemäß Herstellervorgaben durch",
+   "details": {
+    "llm_seite": 1,
+    "llm_absatz": "2.1",
+    "llm_zitat": "Der Auftragnehmer führt viermal jährlich eine planmäßige Wartung gemäß Herstellervorgaben durch."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Pflicht",
+   "aussage": "Der Auftragnehmer muss einen Störungsdienst 365 Tage im Jahr rund um die Uhr bereitstellen.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 1,
+   "absatz": "2.2",
+   "zitat": "Der Auftragnehmer stellt einen Störungsdienst an 365 Tagen im Jahr rund um die Uhr bereit",
+   "details": {
+    "llm_seite": 1,
+    "llm_absatz": "2.2",
+    "llm_zitat": "Der Auftragnehmer stellt einen Störungsdienst an 365 Tagen im Jahr rund um die Uhr bereit."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Anforderung",
+   "aussage": "Die Verfügbarkeit der Kälteanlage muss im Jahresmittel mindestens 99,9 % betragen.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 1,
+   "absatz": "2.3",
+   "zitat": "Die Verfügbarkeit der Kälteanlage muss im Jahresmittel mindestens 99,9 % betragen",
+   "details": {
+    "llm_seite": 1,
+    "llm_absatz": "2.3",
+    "llm_zitat": "Die Verfügbarkeit der Kälteanlage muss im Jahresmittel mindestens 99,9 % betragen."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Frist",
+   "aussage": "Die Reaktionszeit bei Störungen beträgt 2 Stunden ab Eingang der Meldung.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 2,
+   "absatz": "3.1",
+   "zitat": "3.1 Die Reaktionszeit bei Störungen beträgt 2 Stunden ab Eingang der Meldung",
+   "details": {
+    "llm_seite": 2,
+    "llm_absatz": "3.1",
+    "llm_zitat": "3.1 Die Reaktionszeit bei Störungen beträgt 2 Stunden ab Eingang der Meldung."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Frist",
+   "aussage": "Störungen der Kategorie A sind innerhalb von 24 Stunden vollständig zu beseitigen.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 2,
+   "absatz": "3.2",
+   "zitat": "3.2 Störungen der Kategorie A sind innerhalb von 24 Stunden vollständig zu beseitigen",
+   "details": {
+    "llm_seite": 2,
+    "llm_absatz": "3.2",
+    "llm_zitat": "3.2 Störungen der Kategorie A sind innerhalb von 24 Stunden vollständig zu beseitigen."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Frist",
+   "aussage": "Der Wartungsbericht ist spätestens 3 Werktage nach jeder Wartung vorzulegen.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 2,
+   "absatz": "3.3",
+   "zitat": "3.3 Der Wartungsbericht ist spätestens 3 Werktage nach jeder Wartung vorzulegen",
+   "details": {
+    "llm_seite": 2,
+    "llm_absatz": "3.3",
+    "llm_zitat": "3.3 Der Wartungsbericht ist spätestens 3 Werktage nach jeder Wartung vorzulegen."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Vertragsstrafe",
+   "aussage": "Bei Überschreitung der Reaktionszeit nach 3.1 wird eine Vertragsstrafe von 2 % der jährlichen Auftragssumme pro angefangener Stunde fällig.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 2,
+   "absatz": "4.1",
+   "zitat": "4.1 Bei Überschreitung der Reaktionszeit nach 3.1 wird eine Vertragsstrafe von 2 % der jährlichen Auftragssumme pro angefangener Stunde fällig",
+   "details": {
+    "llm_seite": 2,
+    "llm_absatz": "4.1",
+    "llm_zitat": "4.1 Bei Überschreitung der Reaktionszeit nach 3.1 wird eine Vertragsstrafe von 2 % der jährlichen Auftragssumme pro angefangener Stunde fällig."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Vertragsstrafe",
+   "aussage": "Die Vertragsstrafe ist der Höhe nach nicht begrenzt.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 2,
+   "absatz": "4.2",
+   "zitat": "4.2 Die Vertragsstrafe ist der Höhe nach nicht begrenzt",
+   "details": {
+    "llm_seite": 2,
+    "llm_absatz": "4.2",
+    "llm_zitat": "4.2 Die Vertragsstrafe ist der Höhe nach nicht begrenzt."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Frist",
+   "aussage": "Die Gewährleistungsfrist für ausgeführte Arbeiten beträgt 12 Monate ab Abnahme.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 2,
+   "absatz": "5.3",
+   "zitat": "5.3 Die Gewährleistungsfrist für ausgeführte Arbeiten beträgt 12 Monate ab Abnahme",
+   "details": {
+    "llm_seite": 2,
+    "llm_absatz": "5.3",
+    "llm_zitat": "5.3 Die Gewährleistungsfrist für ausgeführte Arbeiten beträgt 12 Monate ab Abnahme."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Pflicht",
+   "aussage": "Die Vergütung wird als jährliche Pauschale quartalsweise im Voraus gezahlt.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 3,
+   "absatz": "6.1",
+   "zitat": "Die Vergütung erfolgt als jährliche Pauschale, zahlbar quartalsweise im Voraus",
+   "details": {
+    "llm_seite": 3,
+    "llm_absatz": "6.1",
+    "llm_zitat": "Die Vergütung erfolgt als jährliche Pauschale, zahlbar quartalsweise im Voraus."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Frist",
+   "aussage": "Der Vertrag verlängert sich automatisch um 12 Monate, wenn er nicht 6 Monate vorher gekündigt wird.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 3,
+   "absatz": "6.2",
+   "zitat": "Der Vertrag läuft 36 Monate und verlängert sich automatisch um jeweils 12 Monate, wenn er nicht mit einer Frist von 6 Monaten gekündigt wird",
+   "details": {
+    "llm_seite": 3,
+    "llm_absatz": "6.2",
+    "llm_zitat": "Der Vertrag läuft 36 Monate und verlängert sich automatisch um jeweils 12 Monate, wenn er nicht mit einer Frist von 6 Monaten gekündigt wird."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Anforderung",
+   "aussage": "Eine zugesicherte Verfügbarkeit der Kälteanlage von 99,5 % im Jahresmittel muss gewährleistet werden.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 3,
+   "absatz": "7.1",
+   "zitat": "Abweichend von Abschnitt 2 gilt eine zugesicherte Verfügbarkeit der Kälteanlage von 99,5 % im Jahresmittel",
+   "details": {
+    "llm_seite": 3,
+    "llm_absatz": "7.1",
+    "llm_zitat": "Abweichend von Abschnitt 2 gilt eine zugesicherte Verfügbarkeit der Kälteanlage von 99,5 % im Jahresmittel."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Ausschluss",
+   "aussage": "Ausfallzeiten durch höhere Gewalt werden nicht berücksichtigt.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 3,
+   "absatz": "7.2",
+   "zitat": "Ausfallzeiten durch höhere Gewalt bleiben unberücksichtigt",
+   "details": {
+    "llm_seite": 3,
+    "llm_absatz": "7.2",
+    "llm_zitat": "Ausfallzeiten durch höhere Gewalt bleiben unberücksichtigt."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Pflicht",
+   "aussage": "Änderungen und Ergänzungen des Vertrags müssen schriftlich erfolgen.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 3,
+   "absatz": "8.1",
+   "zitat": "Änderungen und Ergänzungen dieses Vertrags bedürfen der Schriftform",
+   "details": {
+    "llm_seite": 3,
+    "llm_absatz": "8.1",
+    "llm_zitat": "Änderungen und Ergänzungen dieses Vertrags bedürfen der Schriftform."
+   }
+  },
+  {
+   "ampel": "GRUEN",
+   "kategorie": "Sonstiges",
+   "aussage": "Die Unwirksamkeit einer Bestimmung beeinflusst nicht die Wirksamkeit der übrigen Bestimmungen.",
+   "begruendung": "Wörtlich belegt, Seite und Absatz stimmen.",
+   "quelle": "llm+verifiziert",
+   "seite": 3,
+   "absatz": "8.2",
+   "zitat": "Sollte eine Bestimmung unwirksam sein, bleibt die Wirksamkeit der übrigen Bestimmungen unberührt",
+   "details": {
+    "llm_seite": 3,
+    "llm_absatz": "8.2",
+    "llm_zitat": "Sollte eine Bestimmung unwirksam sein, bleibt die Wirksamkeit der übrigen Bestimmungen unberührt."
+   }
+  }
+ ]
+}
