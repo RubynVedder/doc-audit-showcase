@@ -2,6 +2,10 @@
 
 🇩🇪 [Deutsche Fassung](README.md)
 
+[![doc_audit – watch the demo video](https://img.youtube.com/vi/CXnznJ-wL-M/hqdefault.jpg)](https://youtu.be/CXnznJ-wL-M)
+
+**Demo in under 2 minutes:** made-up spec with pitfalls, real check run, report with evidence, invented AI claims turn RED, NIS2 profile – https://youtu.be/CXnznJ-wL-M
+
 doc_audit checks technical specifications, tenders and contracts **entirely on your own machine**.
 No upload, no cloud – the document never leaves the computer.
 
