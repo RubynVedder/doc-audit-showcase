@@ -1,5 +1,7 @@
 # doc_audit – Lastenhefte und Verträge lokal prüfen, mit Beleg statt Behauptung
 
+🇬🇧 [English version](README.en.md)
+
 doc_audit prüft Lastenhefte, Ausschreibungen und Verträge **komplett auf dem eigenen Rechner**.
 Es gibt keinen Upload und keine Cloud, das Dokument verlässt den Rechner nicht.
 
