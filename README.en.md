@@ -106,3 +106,7 @@ changes to plant and grid parameters, with snapshot and rollback.
 ## Contact
 
 Interested in a demo or an adaptation for your own documents? Reach out via [LinkedIn](https://www.linkedin.com/in/rubyn-v-442989351/).
+
+---
+
+Ideas, concepts and implementations in collaboration with Richel Vedder.

@@ -109,3 +109,7 @@ BSI-Meldung zählt.
 ## Kontakt
 
 Interesse an einer Vorführung oder an einer Anpassung für eigene Dokumente? Gern über [LinkedIn](https://www.linkedin.com/in/rubyn-v-442989351/) melden.
+
+---
+
+Ideen, Konzeptionen und Umsetzungen in Zusammenarbeit mit Richel Vedder.
