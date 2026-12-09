@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.en.md)
 
-[![doc_audit – Demo-Video ansehen](https://img.youtube.com/vi/x9morrk0HVk/hqdefault.jpg)](https://youtu.be/x9morrk0HVk)
+[![doc_audit – Video ansehen](https://img.youtube.com/vi/x9morrk0HVk/hqdefault.jpg)](https://youtu.be/x9morrk0HVk)
 
 **Demo in knapp 2 Minuten:** erfundenes Lastenheft mit Fallstricken, echter Prüflauf, Bericht mit Belegen, erfundene KI-Aussagen werden ROT, NIS2-Profil – https://youtu.be/x9morrk0HVk
 
