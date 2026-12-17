@@ -4,7 +4,7 @@
 
 [![doc_audit – Video ansehen](https://img.youtube.com/vi/x9morrk0HVk/hqdefault.jpg)](https://youtu.be/x9morrk0HVk)
 
-**Demo in knapp 2 Minuten:** erfundenes Lastenheft mit Fallstricken, echter Prüflauf, Bericht mit Belegen, erfundene KI-Aussagen werden ROT, NIS2-Profil – https://youtu.be/x9morrk0HVk
+**Video in knapp 2 Minuten:** erfundenes Lastenheft mit Fallstricken, echter Prüflauf, Bericht mit Belegen, erfundene KI-Aussagen werden ROT, NIS2-Profil – https://youtu.be/x9morrk0HVk
 
 doc_audit prüft Lastenhefte, Ausschreibungen und Verträge **komplett auf dem eigenen Rechner**.
 Es gibt keinen Upload und keine Cloud, das Dokument verlässt den Rechner nicht.
